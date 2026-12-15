@@ -27,6 +27,12 @@ Privacy policies and terms of use for the Benosso apps on the Wix App Market.
 - [Privacy Policy](/telegram-notifier-privacy/)
 - [Terms of Use](/telegram-notifier-terms/)
 
+## Benosso Vitrine
+Product feed and ad management for Wix stores, for ChatGPT Ads (privacy and terms in English and Turkish / Türkçe ve İngilizce).
+- [Overview](/vitrine/)
+- [Privacy Policy](/vitrine-privacy/)
+- [Terms of Service and Data Processing Addendum](/vitrine-terms/)
+
 ## inworked (Shaot)
 Free payroll & working-hours tracker for workers in Israel — [inworked.com](https://inworked.com)
 - [Privacy Policy](/inworked-privacy/)
