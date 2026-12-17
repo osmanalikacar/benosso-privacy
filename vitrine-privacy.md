@@ -8,7 +8,7 @@ permalink: /vitrine-privacy/
 
 [Türkçe](#tr) · [English](#en)
 
-**Last updated / Son güncelleme:** December 15, 2026 / 15 Aralık 2026 · **Version / Sürüm:** 2026-12-15
+**Last updated / Son güncelleme:** December 17, 2026 / 17 Aralık 2026 · **Version / Sürüm:** 2026-12-17
 
 ---
 
@@ -16,7 +16,7 @@ permalink: /vitrine-privacy/
 
 # Benosso Vitrine — Gizlilik Politikası ve KVKK Aydınlatma Metni (TR)
 
-**Son güncelleme:** 15 Aralık 2026 · **Sürüm:** 2026-12-15
+**Son güncelleme:** 17 Aralık 2026 · **Sürüm:** 2026-12-17
 
 Bu metin, Benosso'nun Wix App Market'te sunduğu **Benosso Vitrine** uygulamasının hangi verileri, neden ve ne kadar süreyle işlediğini anlatır; aynı zamanda 6698 sayılı Kişisel Verilerin Korunması Kanunu ("KVKK") m.10 kapsamında aydınlatma metnidir. Benosso'nun diğer uygulamaları için yayınlanan metinler kendi uygulamalarını kapsar; Benosso Vitrine için bu metin esastır.
 
@@ -46,7 +46,7 @@ Bu metin, Benosso'nun Wix App Market'te sunduğu **Benosso Vitrine** uygulaması
 - Kampanya ayarları, reklam metinleri, bağlam ipuçları, bütçe ve durum bilgisi.
 - OpenAI'dan okunan rapor rakamları: gösterim, tıklama, harcama, dönüşüm; ülke, platform ve cihaz kırılımı. Kaç farklı kişinin reklamı gördüğü bilgisi OpenAI tarafından verilmez ve bizde yoktur.
 
-**F. Satış ölçümü** (yalnız satıcı "Ölçümü aç" derse ve paketi izin veriyorsa). Wix siparişinden: sipariş kimliği, tutar, para birimi, onay zamanı, satış kanalı. Ziyaretçi bir reklamdan geldiyse reklam tıklama referansı (§8). Alıcının kişisel bilgileri okunmaz ve OpenAI'a gönderilmez.
+**F. Satış ölçümü** (yalnız satıcı "Ölçümü aç" derse ve paketi izin veriyorsa). Wix siparişinden: sipariş kimliği, tutar, para birimi, onay zamanı, satış kanalı. Ziyaretçi bir reklamdan geldiyse reklam tıklama referansı (§8). Alıcının kişisel bilgileri okunmaz ve OpenAI'a gönderilmez. Ölçüm açıkken uygulama satıcının reklam hesabında satın alma dönüşüm etkinliğini oluşturur ve panelden açılmış kampanyalara bağlar; reklam hesabı değişirse ölçüm kurulumunu yeni hesapta yeniler. Kampanyanın bütçesi, durumu ve hedefi değişmez; Ads Manager'da dışarıda açılmış kampanyalara dokunulmaz.
 
 **G. Kullanım ve teknik kayıtlar.** Panelde atılan adımlar (ör. kurulum adımı, reklam yayınlandı), Wix'in panel asistanı Aria'nın çağırdığı araç adı, bildirimler, işlem kayıtları (audit). IP adresi kaydedilmez; ölçüm ve benzeri uçlarda yalnız kötüye kullanımı sınırlamak için anahtarlı tek yönlü özeti, kısa süreli (dakikalık) sayaçta kullanılır. Feed adresine yapılan erişimlerde yalnız günlük sayılar tutulur, IP ve tarayıcı bilgisi saklanmaz. Barındırma ve altyapı sağlayıcılarının kendi teknik günlükleri (ör. bağlantı kayıtları) olabilir; bunlar sağlayıcıların politikalarına tabidir.
 
@@ -72,15 +72,15 @@ Verileri satmayız, reklam için kullanmayız. Hizmet için şu sağlayıcılar�
 
 | Sağlayıcı | Ne için | Hangi veri | Konum |
 |---|---|---|---|
-| Wix | Uygulamanın çalıştığı platform; katalog, sipariş, işletme bilgisi kaynağı; abonelik ödemesi | Wix'teki veriler (Wix kendi politikasına tabidir) | Wix verileri kendi altyapısında ve grup şirketlerinde, AB dışındaki ülkelerde (ABD dahil) de işleyebilir; yeri Wix belirler |
+| Wix | Uygulamanın çalıştığı platform; katalog, sipariş, işletme bilgisi kaynağı; abonelik ödemesi; kullanım adımlarının bildirilmesi | Wix'teki veriler (Wix kendi politikasına tabidir). Uygulamanın kullanım adımları (panel açılışı, kurulumun bitmesi, ilk reklam yayını, paket yükseltme) yalnız olay adı ve paket adıyla Wix'e bildirilir; kişisel veri gönderilmez | Wix verileri kendi altyapısında ve grup şirketlerinde, AB dışındaki ülkelerde (ABD dahil) de işleyebilir; yeri Wix belirler |
 | Vercel | Sunucu ve feed dosyalarının barındırılması | Tüm uygulama verisi | AB (Frankfurt); AB dışında da işlenebilir |
 | Neon | Veritabanı | Tüm uygulama verisi (sırlar şifreli) | AB (Frankfurt); AB dışında da işlenebilir |
 | Upstash Redis | Kısa süreli önbellek, sayaçlar | Kısa ömürlü anahtarlar, şifreli Wix erişim belirteci, reklam tıklama referansı (72 saat) | AB (Frankfurt) |
 | Upstash QStash | İş kuyruğu | İş kimlikleri | AB dışında da işlenebilir |
 | Resend | İşlem e-postalarının gönderimi | Site sahibi e-postası, e-posta içeriği | ABD ve AB dışı ülkeler (Resend kayıtlarını ABD'de tuttuğunu bildirir) |
 | Google Analytics 4 | Toplu kullanım ölçümü | Site kimliğinin tek yönlü özeti, olay adı, paket. Ad, e-posta, IP gönderilmez | ABD dahil AB dışı ülkeler |
-| OpenAI (API) | Ücretli paketlerde otomatik metin üretimi | **Ürün verisi ve mağaza adı:** mağaza adı, ürün adı, açıklama, marka, seçenek ve özellikler (renk, beden, malzeme vb.), kategori ve koleksiyon adları, indirim yüzdesi ve ücretsiz kargo durumu; metinlerden e-posta, telefon, bağlantı ve uzun sayılar temizlenir. Mağaza adı dışında işletme profili, iletişim bilgisi, site sahibi e-postası, vergi numarası, sipariş ve alıcı verisi gönderilmez | ABD |
-| OpenAI (Ads) | Satıcının kendi reklam hesabında reklam, rapor, satış ölçümü | Satıcının talimatıyla: ürün feed'i, reklam metni ve ipuçları, sipariş kimliği/tutarı/para birimi/zamanı, site adresi ve tıklama referansı | ABD |
+| OpenAI (API) | Ücretli paketlerde otomatik metin üretimi; reklam metni ve ipuçlarının 12 dile çevrilmesi, geri çeviriyle denetimi ve panel dilinde anlamının çıkarılması; satıcının kendi yazdığı reklam metni ve ipuçlarının denetimi | **Ürün verisi, mağaza adı, reklam metni ve ipuçları (satıcının kendi yazdıkları dahil):** mağaza adı, ürün adı, açıklama, marka, seçenek ve özellikler (renk, beden, malzeme vb.), kategori ve koleksiyon adları, indirim yüzdesi ve ücretsiz kargo durumu; reklam metni ve bağlam ipuçları; metinlerden e-posta, telefon, bağlantı ve uzun sayılar temizlenir. Mağaza adı dışında işletme profili, iletişim bilgisi, site sahibi e-postası, vergi numarası, sipariş ve alıcı verisi gönderilmez | ABD |
+| OpenAI (Ads) | Satıcının kendi reklam hesabında reklam, rapor, satış ölçümü (satın alma dönüşüm etkinliğinin kurulması ve panel kampanyalarına bağlanması dahil) | Satıcının talimatıyla: ürün feed'i, reklam metni ve ipuçları, dönüşüm etkinliği ayarı, sipariş kimliği/tutarı/para birimi/zamanı, site adresi ve tıklama referansı | ABD |
 
 - **OpenAI Ads ilişkisi satıcı ile OpenAI arasındadır.** Satıcının reklam hesabı, harcaması ve OpenAI'a verdiği bilgiler OpenAI'ın kendi koşullarına ve gizlilik politikasına tabidir. Biz yalnız satıcının verdiği anahtarla, satıcının panelde başlattığı işlemleri yaparız.
 - **Metin üretimi:** OpenAI API isteklerinde yanıtların OpenAI tarafında saklanmamasını isteriz (`store: false`). OpenAI, API üzerinden gönderilen verinin varsayılan olarak model eğitiminde kullanılmadığını bildirir; kötüye kullanım denetimi için tuttuğu kayıtları varsayılan olarak en çok 30 gün tuttuğunu, yasal zorunluluk ya da hizmetin veya üçüncü kişilerin zarardan korunması için gerekli olduğunda bu sürenin uzayabileceğini belirtir. Bu süre ve koşullar OpenAI'ın politikasına tabidir ve değişebilir.
@@ -130,7 +130,7 @@ Silme mutlak değildir; §5 tablosundaki şu kayıtlar kendi sürelerince kalabi
 
 - Bağlantı anahtarları, işletme profili değerleri ve site sahibi e-postası AES-256-GCM ile şifrelenir; her değer yalnız ait olduğu site için çözülebilir. Diğer veriler (ör. sitenin görünen adı, ürün verisi) bu şifreleme alanlarının dışındadır. Şifreleme anahtarları veritabanında değil, sunucu ortamında tutulur ve değiştirilebilir.
 - Feed adresleri tahmin edilemez ve satıcı tarafından yenilenebilir; eski adres hemen kapanır.
-- Uygulama Wix'te yalnız okuma izinleriyle çalışır (satış ölçümü için site koduna yazma izni hariç).
+- Uygulama Wix'te yalnız okuma izinleriyle çalışır. İstisnalar: satış ölçümü ve çerez bildirimi kodunun siteye eklenmesi; satıcı çerez bildirimini açarsa sitenin varsayılan çerez tercihinin "yalnız zorunlu" yapılması (bildirim kapatılınca önceki hâline döner). Katalog ve diğer Wix verilerine yazılmaz.
 - Kayıtlarda e-posta, telefon, anahtar gibi değerler maskelenir.
 - Hiçbir sistem tamamen risksiz değildir. Bir veri ihlalini öğrenirsek, veri sorumlusu olduğumuz verilerde mevzuatın öngördüğü sürede (KVKK m.12 ve Kurul kararı uyarınca en geç 72 saat içinde Kurul'a; gerekirse etkilenen kişilere) bildiririz. Veri işleyen olduğumuz verilerde ihlali öğrendiğimizde gecikmeksizin satıcıya haber veririz ve satıcının kendi bildirim yükümlülüğünü yerine getirebilmesi için gereken bilgiyi sağlarız.
 
@@ -143,6 +143,15 @@ Satıcı "Ölçümü aç" derse sitesine küçük bir Benosso Vitrine kodu eklen
 - OpenAI'ın kendi kodunu siteye yüklemez; alıcının adını, e-postasını ve adresini okumaz. Ziyaretçinin tarayıcısı ölçüm isteğini doğrudan sunucumuza gönderdiği için isteğin IP adresi sunucumuza ulaşır; IP adresi kaydedilmez, yalnız kötüye kullanımı sınırlamak için anahtarlı tek yönlü özeti kısa süreli (dakikalık) sayaçta kullanılır. Barındırma sağlayıcısının kendi teknik günlükleri olabilir.
 
 Satıcı, kendi sitesinin çerez ve gizlilik metninde bu ölçümden ziyaretçilerini haberdar etmekle yükümlüdür. Örnek ifade: *"Bu site, bir ChatGPT reklamından geldiyseniz ve pazarlama çerezlerine izin verdiyseniz, satışın reklamla eşleştirilmesi için tarayıcınızda bir reklam referansı saklar (30 günden eskisi kullanılmaz) ve satın alma sırasında sipariş numaranızla birlikte Benosso Vitrine sunucusuna gönderir; sunucu IP adresinizi kaydetmez, yalnız kötüye kullanımı sınırlamak için kısa süreli tek yönlü bir özetini kullanır. Reklam sağlayıcısına yalnız sipariş numarası, tutar, para birimi, sipariş zamanı, site adresi ve reklam referansı iletilir; adınız, e-postanız ve adresiniz iletilmez."*
+
+## 8A. Çerez bildirimi (isteğe bağlı)
+
+Satıcı panelden "Çerez bildirimini aç" derse sitesine ziyaretçiden çerez tercihi soran küçük bir bildirim kodu eklenir ve sitenin varsayılan çerez tercihi "yalnız zorunlu" yapılır. Özellik varsayılan olarak **kapalıdır**; kapatılınca kod kaldırılır ve varsayılan tercih önceki hâline döner. Bu kod:
+- **Çerez yazmaz, tarayıcıda (`localStorage` dahil) bilgi saklamaz, ağ isteği yapmaz** ve kişisel veri okumaz; Benosso ziyaretçinin seçimini görmez ve saklamaz.
+- Ziyaretçinin seçimini (kabul, red ya da kategori seçimi) **Wix'in onay sistemine** kaydeder; kaydı Wix tutar ve satış ölçümü kodu (§8) bu seçime uyar.
+- Ziyaretçi seçimini sonradan "Çerez tercihleri" düğmesiyle değiştirebilir.
+
+Çerez bildirimi hukuki uygunluk garantisi vermez; sitenin çerez ve gizlilik mevzuatına uygunluğu satıcının sorumluluğundadır.
 
 ## 9. Haklarınız ve başvuru
 
@@ -162,7 +171,7 @@ Bu metin değişirse güncel tarih ve sürüm burada yayınlanır. Yeni veri tü
 
 # Benosso Vitrine — Privacy Policy and KVKK Notice (EN)
 
-**Last updated:** December 15, 2026 · **Version:** 2026-12-15
+**Last updated:** December 17, 2026 · **Version:** 2026-12-17
 
 This document explains what data the **Benosso Vitrine** app, offered by Benosso on the Wix App Market, processes, why, and for how long. It also serves as the notice under Article 10 of Turkish Law No. 6698 on the Protection of Personal Data ("KVKK"). Policies published for other Benosso apps cover those apps only; for Benosso Vitrine this document prevails.
 
@@ -192,7 +201,7 @@ This document explains what data the **Benosso Vitrine** app, offered by Benosso
 - Campaign settings, ad copy, context hints, budget and status.
 - Report figures read from OpenAI: impressions, clicks, spend, conversions; by country, platform and device. OpenAI does not provide how many different people saw an ad, and we do not have it.
 
-**F. Sales measurement** (only if the merchant turns on measurement and the plan includes it). From the Wix order: order ID, amount, currency, approval time, sales channel. If the visitor came from an ad, the ad click reference (§8). Buyers' personal details are not read and not sent to OpenAI.
+**F. Sales measurement** (only if the merchant turns on measurement and the plan includes it). From the Wix order: order ID, amount, currency, approval time, sales channel. If the visitor came from an ad, the ad click reference (§8). Buyers' personal details are not read and not sent to OpenAI. While measurement is on, the app creates the purchase conversion event in the merchant's ads account and links it to campaigns opened from the dashboard; if the ads account changes, it sets measurement up again in the new account. The campaign's budget, status and objective do not change; campaigns opened outside, in Ads Manager, are not touched.
 
 **G. Usage and technical records.** Steps taken in the dashboard (e.g. setup step, ad published), the name of the tool called by Aria (Wix's dashboard assistant), notifications, audit records. IP addresses are not recorded; on measurement and similar endpoints only a keyed one-way digest of the IP is used, in a short-lived (per-minute) counter, to limit abuse. For access to feed URLs we keep only daily counts, not IP or browser details. Our hosting and infrastructure providers may keep their own technical logs (e.g. connection logs), which are subject to their policies.
 
@@ -218,15 +227,15 @@ We do not sell data or use it for advertising. We use these providers to deliver
 
 | Provider | Purpose | Data | Location |
 |---|---|---|---|
-| Wix | Platform the app runs on; source of catalog, orders and business details; subscription billing | Data in Wix (subject to Wix's own policy) | Wix may process data in its own infrastructure and group companies, including countries outside the EU (including the USA); Wix determines the location |
+| Wix | Platform the app runs on; source of catalog, orders and business details; subscription billing; reporting of usage milestones | Data in Wix (subject to Wix's own policy). Usage milestones (dashboard opened, setup finished, first ad published, plan upgrade) are reported to Wix with only the event name and plan name; no personal data is sent | Wix may process data in its own infrastructure and group companies, including countries outside the EU (including the USA); Wix determines the location |
 | Vercel | Hosting servers and feed files | All app data | EU (Frankfurt); may also be processed outside the EU |
 | Neon | Database | All app data (secrets encrypted) | EU (Frankfurt); may also be processed outside the EU |
 | Upstash Redis | Short-lived cache, counters | Short-lived keys, encrypted Wix access token, ad click reference (72 hours) | EU (Frankfurt) |
 | Upstash QStash | Job queue | Job IDs | May be processed outside the EU |
 | Resend | Sending transactional emails | Site owner email, email content | USA and other non-EU countries (Resend states it keeps its records in the USA) |
 | Google Analytics 4 | Aggregate usage measurement | One-way hash of the site ID, event name, plan. No name, email or IP | Countries outside the EU including the USA |
-| OpenAI (API) | Automatic text generation on paid plans | **Product data and the store name:** store name, product name, description, brand, options and attributes (colour, size, material, etc.), category and collection names, discount percentage and free-shipping status; emails, phone numbers, links and long numbers are stripped from the texts. Apart from the store name, no business profile, contact details, site owner email, tax ID, order or buyer data is sent | USA |
-| OpenAI (Ads) | Ads, reports and sales measurement in the merchant's own ads account | On the merchant's instructions: product feed, ad copy and hints, order ID/amount/currency/time, site address and click reference | USA |
+| OpenAI (API) | Automatic text generation on paid plans; translating ad copy and hints into 12 languages, checking them by back-translation and deriving their meaning in the dashboard language; checking ad copy and hints the merchant writes themselves | **Product data, the store name, ad copy and hints (including what the merchant writes):** store name, product name, description, brand, options and attributes (colour, size, material, etc.), category and collection names, discount percentage and free-shipping status; ad copy and context hints; emails, phone numbers, links and long numbers are stripped from the texts. Apart from the store name, no business profile, contact details, site owner email, tax ID, order or buyer data is sent | USA |
+| OpenAI (Ads) | Ads, reports and sales measurement in the merchant's own ads account (including setting up the purchase conversion event and linking it to dashboard campaigns) | On the merchant's instructions: product feed, ad copy and hints, conversion event setting, order ID/amount/currency/time, site address and click reference | USA |
 
 - **The OpenAI Ads relationship is between the merchant and OpenAI.** The merchant's ads account, spend and anything given to OpenAI are subject to OpenAI's own terms and privacy policy. We only perform the actions the merchant starts in the dashboard, using the key the merchant provides.
 - **Text generation:** in OpenAI API requests we ask that responses are not stored by OpenAI (`store: false`). OpenAI states that data sent through its API is not used to train its models by default, and that it keeps abuse-monitoring logs for up to 30 days by default, and that this may be longer where required by law or reasonably necessary to protect its services or third parties from harm. These periods and conditions are governed by OpenAI's policy and may change.
@@ -275,7 +284,7 @@ Deletion is not absolute; the following records in the §5 table may remain for 
 
 - Connection keys, business profile values and site owner email are encrypted with AES-256-GCM; each value can be decrypted only for the site it belongs to. Other data (e.g. the site's display name, product data) is outside these encrypted fields. Encryption keys are kept in the server environment, not in the database, and can be rotated.
 - Feed URLs cannot be guessed and can be renewed by the merchant; the old URL stops working at once.
-- The app uses read-only permissions in Wix (except permission to add the sales measurement code to the site).
+- The app uses read-only permissions in Wix. Exceptions: adding the sales measurement code and the cookie notice code to the site; and, if the merchant turns on the cookie notice, setting the site's default cookie preference to "essential only" (it returns to its previous state when the notice is turned off). Catalog and other Wix data are not written to.
 - Values such as emails, phone numbers and keys are masked in logs.
 - No system is risk-free. If we become aware of a data breach affecting data for which we are the controller, we notify within the time required by law (under KVKK Art. 12 and the Board's decision, the Board within 72 hours at the latest, and affected persons where required). For data for which we are the processor, we inform the merchant without delay and provide the information the merchant needs to meet its own notification duties.
 
@@ -288,6 +297,15 @@ If the merchant turns on measurement, a small Benosso Vitrine code is added to t
 - It does not load OpenAI's own code and does not read the buyer's name, email or address. Because the visitor's browser sends the measurement request directly to our server, the request's IP address reaches our server; the IP address is not recorded, and only a keyed one-way digest of it is used, in a short-lived (per-minute) counter, to limit abuse. Our hosting provider may keep its own technical logs.
 
 The merchant is responsible for informing its visitors about this measurement in its own cookie and privacy notice. Sample wording: *"If you came from a ChatGPT ad and allowed marketing cookies, this site stores an ad reference in your browser (references older than 30 days are not used) and, at purchase, sends it together with your order number to the Benosso Vitrine server; that server does not record your IP address and uses only a short-lived one-way digest of it to limit abuse. Only the order number, amount, currency, order time, site address and ad reference are passed to the ad provider; your name, email and address are not passed on."*
+
+## 8A. Cookie notice (optional)
+
+If the merchant turns on "Cookie notice" in the dashboard, a small notice code that asks visitors for their cookie preference is added to the site, and the site's default cookie preference is set to "essential only". The feature is **off by default**; when turned off, the code is removed and the default preference returns to its previous state. This code:
+- **Does not set cookies, does not store information in the browser (including `localStorage`), makes no network requests**, and reads no personal data; Benosso does not see or store the visitor's choice.
+- Records the visitor's choice (accept, reject or per-category) in **Wix's consent system**; Wix keeps the record, and the sales measurement code (§8) follows this choice.
+- Lets the visitor change the choice later with the "Cookie preferences" button.
+
+The cookie notice does not guarantee legal compliance; compliance of the site with cookie and privacy law is the merchant's responsibility.
 
 ## 9. Your rights and how to contact us
 

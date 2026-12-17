@@ -18,4 +18,4 @@ permalink: /vitrine/
 
 *Benosso Vitrine is an independent product by Benosso. It is not affiliated with, endorsed or sponsored by OpenAI. ChatGPT is a trademark of OpenAI. / Benosso Vitrine, Benosso'nun bağımsız bir ürünüdür; OpenAI ile bağlantılı değildir, OpenAI tarafından onaylanmamış veya desteklenmemiştir. ChatGPT, OpenAI'ın ticari markasıdır.*
 
-**Last updated / Son güncelleme:** December 15, 2026 / 15 Aralık 2026
+**Last updated / Son güncelleme:** December 17, 2026 / 17 Aralık 2026
