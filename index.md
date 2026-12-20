@@ -41,3 +41,6 @@ Free payroll & working-hours tracker for workers in Israel — [inworked.com](ht
 Turkish e-invoicing app (terms in Turkish and English / Türkçe ve İngilizce).
 - [Terms of Use / Kullanım Koşulları](/e-fatura-terms/)
 - [Gizlilik Politikası](https://wixfatura.benosso.com/gizlilik) · [KVKK Aydınlatma Metni](https://wixfatura.benosso.com/kvkk)
+
+## Tanıtım e-postaları / Marketing e-mails
+- [KVKK Aydınlatma Metni](/iletisim-aydinlatma/)
