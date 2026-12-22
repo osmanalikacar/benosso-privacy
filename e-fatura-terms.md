@@ -8,7 +8,7 @@ permalink: /e-fatura-terms/
 
 [Türkçe](#tr) · [English](#en)
 
-**Yürürlük / Effective:** 17.11.2026
+**Yürürlük / Effective:** 22.12.2026
 
 Kişisel veriler için / For personal data: [Gizlilik Politikası](https://wixfatura.benosso.com/gizlilik) · [KVKK Aydınlatma Metni ve Veri İşleme Sözleşmesi (DPA)](https://wixfatura.benosso.com/kvkk)
 
@@ -18,7 +18,7 @@ Kişisel veriler için / For personal data: [Gizlilik Politikası](https://wixfa
 
 # Benosso E-Fatura — Kullanım Koşulları (TR)
 
-**Yürürlük:** 17.11.2026
+**Yürürlük:** 22.12.2026
 
 ## 1. Taraflar ve Kapsam
 İşbu Kullanım Koşulları ("Sözleşme"), **Benosso İnternet Yazılım İthalat İhracat Ticaret ve Bilgi Teknolojileri A.Ş.** ("Benosso") ile Uygulama'yı Wix mağazasına kuran gerçek/tüzel kişi ("Kullanıcı") arasındaki hizmet kullanımını düzenler. Kullanıcı, bir işletme/tüzel kişi adına hareket ediyorsa, bu işletmeyi temsile yetkili olduğunu beyan ve taahhüt eder. Uygulamayı Wix üzerinden kurup KVKK onayını vererek Sözleşme'yi elektronik ortamda kabul etmiş sayılırsınız. Sözleşme, Gizlilik Politikası, KVKK Aydınlatma Metni ve Veri İşleme Sözleşmesi (DPA) ile birlikte bir bütün oluşturur; kişisel veri konularında çelişki hâlinde DPA ve KVKK Aydınlatma Metni esas alınır.
@@ -27,7 +27,7 @@ Kişisel veriler için / For personal data: [Gizlilik Politikası](https://wixfa
 **Kullanıcı:** Uygulama'yı kuran mağaza sahibi. **Yetkilendirilmiş Kullanıcı:** Kullanıcı'nın hesabı kullanması için yetkilendirdiği üçüncü kişi (ör. muhasebecisi, çalışanı); Yetkilendirilmiş Kullanıcı'nın Uygulama üzerindeki tüm eylemlerinden Kullanıcı sorumludur. **Sağlayıcı:** Kullanıcı'nın bağladığı muhasebe programı/entegratör (Paraşüt, QNB eSolutions, Logo İşbaşı, Uyumsoft, Nilvera arasından Kullanıcı'nın seçtiği).
 
 ## 3. Hizmetin Tanımı
-Wix siparişlerini Kullanıcı'nın muhasebe programına (Paraşüt, QNB eSolutions, Uyumsoft, Nilvera, Logo İşbaşı vb.) ileten **entegrasyon köprüsü**. Benosso fatura kesmez, GİB'e göndermez, arşiv tutmaz; belgenin oluşturulması/gönderilmesi/saklanması ve mevzuata uygunluğu Kullanıcı'nın programına/entegratörüne aittir.
+Wix siparişlerini Kullanıcı'nın muhasebe programına (Paraşüt, QNB eSolutions, Uyumsoft, Nilvera, EDM Bilişim, Logo İşbaşı vb.) ileten **entegrasyon köprüsü**. Benosso fatura kesmez, GİB'e göndermez, arşiv tutmaz; belgenin oluşturulması/gönderilmesi/saklanması ve mevzuata uygunluğu Kullanıcı'nın programına/entegratörüne aittir.
 
 ## 4. Hesap Güvenliği
 Kullanıcı, Wix hesabının ve Uygulama'ya bağladığı muhasebe programı erişim bilgilerinin gizliliğinden ve güvenliğinden sorumludur. Bu bilgiler kullanılarak Uygulama üzerinden gerçekleştirilen her türlü işlem Kullanıcı tarafından gerçekleştirilmiş sayılır ve bundan doğan yasal/cezai sorumluluk Kullanıcı'ya aittir. Kullanıcı, erişim bilgilerinin yetkisiz kullanıldığından şüphelenmesi hâlinde durumu derhal **support@benosso.com** adresine bildirmekle yükümlüdür.
@@ -52,7 +52,7 @@ Uygulama, Wix üzerinden yönetilen paketlerle sunulur. Ücretsiz paket süresiz
 Uygulama'ya, yazılımına, marka, logo ve tasarımına ilişkin tüm haklar Benosso'ya aittir. Kullanıcı, Benosso'nun açık yazılı izni olmaksızın Uygulama'yı kopyalayamaz, değiştiremez, çoğaltamaz, tersine mühendisliğe tabi tutamaz, kaynak koduna ulaşmaya çalışamaz veya Benosso'nun ticari unvanını, markalarını, logosunu kullanamaz.
 
 ## 9. Sorumluluk Reddi ve Sınırlaması
-Hizmet "olduğu gibi" sunulur; Benosso, Uygulama'nın kesintisiz veya hatasız çalışacağını taahhüt etmez. Muhasebe programı/entegratör, GİB veya Wix altyapısı kaynaklı hata, kesinti veya gecikmelerden Benosso sorumlu değildir. Uygulama içinde Sağlayıcı'ların (Paraşüt, QNB, Logo İşbaşı, Uyumsoft, Nilvera) kendi web sitelerine yönlendiren bağlantılar bulunabilir; bu sitelerin içeriği ve uygulamaları Benosso'nun kontrolünde olmadığından Benosso bunlardan sorumlu değildir. Benosso'nun sorumluluğu, hukukun izin verdiği azami ölçüde sınırlı olup kâr kaybı, itibar kaybı dahil hiçbir dolaylı, arızi veya cezai zararı kapsamaz.
+Hizmet "olduğu gibi" sunulur; Benosso, Uygulama'nın kesintisiz veya hatasız çalışacağını taahhüt etmez. Muhasebe programı/entegratör, GİB veya Wix altyapısı kaynaklı hata, kesinti veya gecikmelerden Benosso sorumlu değildir. Uygulama içinde Sağlayıcı'ların (Paraşüt, QNB, Logo İşbaşı, Uyumsoft, Nilvera, EDM Bilişim) kendi web sitelerine yönlendiren bağlantılar bulunabilir; bu sitelerin içeriği ve uygulamaları Benosso'nun kontrolünde olmadığından Benosso bunlardan sorumlu değildir. Benosso'nun sorumluluğu, hukukun izin verdiği azami ölçüde sınırlı olup kâr kaybı, itibar kaybı dahil hiçbir dolaylı, arızi veya cezai zararı kapsamaz.
 
 Faturaların zamanında ve mevzuata uygun düzenlenmesi münhasıran Kullanıcı'nın sorumluluğundadır. Benosso E-Fatura, siparişleri Kullanıcı'nın bağlı olduğu e-fatura sağlayıcısına iletmekle görevli bir aracı yazılımdır. Uygulama'nın gönderdiği hatırlatma ve uyarılar yalnızca bilgilendirme amaçlıdır; bu bildirimlerin gönderilmemesi, gecikmesi veya Kullanıcı'ya ulaşmaması Kullanıcı'nın yasal yükümlülüklerini ortadan kaldırmaz ve Benosso'ya herhangi bir sorumluluk yüklemez. Süresinde düzenlenmeyen faturalardan doğabilecek vergi cezaları ve diğer yasal/cezai sonuçlar Kullanıcı'ya aittir.
 
@@ -105,7 +105,7 @@ These Terms of Use (the "Agreement") govern use of the service between **Benosso
 **User:** the store owner who installs the App. **Authorised User:** a third party the User authorises to use the account (e.g. their accountant or employee); the User is responsible for all actions of an Authorised User in the App. **Provider:** the accounting software or integrator the User connects (chosen by the User from Paraşüt, QNB eSolutions, Logo İşbaşı, Uyumsoft and Nilvera).
 
 ## 3. The Service
-An **integration bridge** that passes Wix orders to the User's accounting software (Paraşüt, QNB eSolutions, Uyumsoft, Nilvera, Logo İşbaşı, etc.). Benosso does not issue invoices, does not submit them to the Turkish Revenue Administration (GİB) and does not keep an archive; creating, sending and storing the document, and its legal compliance, are the responsibility of the User's software or integrator.
+An **integration bridge** that passes Wix orders to the User's accounting software (Paraşüt, QNB eSolutions, Uyumsoft, Nilvera, EDM Bilişim, Logo İşbaşı, etc.). Benosso does not issue invoices, does not submit them to the Turkish Revenue Administration (GİB) and does not keep an archive; creating, sending and storing the document, and its legal compliance, are the responsibility of the User's software or integrator.
 
 ## 4. Account Security
 The User is responsible for keeping their Wix account and the access credentials of the accounting software connected to the App confidential and secure. Any action taken in the App using these credentials is deemed to be taken by the User, and the User bears the resulting legal and criminal liability. If the User suspects unauthorised use of the credentials, they must notify **support@benosso.com** immediately.
@@ -130,7 +130,7 @@ The App is offered in plans managed through Wix. The free plan is indefinite and
 All rights in the App, its software, brand, logo and design belong to Benosso. Without Benosso's express written permission, the User may not copy, modify, reproduce or reverse engineer the App, attempt to access its source code, or use Benosso's trade name, trademarks or logo.
 
 ## 9. Disclaimer and Limitation of Liability
-The service is provided "as is"; Benosso does not undertake that the App will run without interruption or error. Benosso is not responsible for errors, outages or delays caused by the accounting software or integrator, GİB or Wix infrastructure. The App may contain links to Providers' own websites (Paraşüt, QNB, Logo İşbaşı, Uyumsoft, Nilvera); as the content and practices of these sites are outside Benosso's control, Benosso is not responsible for them. To the maximum extent permitted by law, Benosso's liability is limited and does not cover any indirect, incidental or punitive damages, including loss of profit or reputation.
+The service is provided "as is"; Benosso does not undertake that the App will run without interruption or error. Benosso is not responsible for errors, outages or delays caused by the accounting software or integrator, GİB or Wix infrastructure. The App may contain links to Providers' own websites (Paraşüt, QNB, Logo İşbaşı, Uyumsoft, Nilvera, EDM Bilişim); as the content and practices of these sites are outside Benosso's control, Benosso is not responsible for them. To the maximum extent permitted by law, Benosso's liability is limited and does not cover any indirect, incidental or punitive damages, including loss of profit or reputation.
 
 Issuing invoices on time and in compliance with the law is solely the User's responsibility. Benosso E-Fatura is intermediary software whose task is to pass orders to the User's e-invoice provider. Reminders and warnings sent by the App are for information only; if they are not sent, are delayed or do not reach the User, this does not remove the User's legal obligations and places no liability on Benosso. Tax penalties and other legal or criminal consequences of invoices not issued on time belong to the User.
 
